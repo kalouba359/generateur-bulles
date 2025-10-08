@@ -1,13 +1,22 @@
-body{
-    min-height: 100vh;
-    overflow: hidden;
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  
 }
-.bubble{
-    background-color: aqua;
-    border-radius: 100px;
-    opacity: 0;
-    animation: anim 8s ease forwards;
-    filter: hue-rotate(0);
-    
-    
+.bubble {
+    position: absolute;
+  background-color: rgb(255, 72, 0);
+  width: 300px;
+  border-radius: 300px;
+  opacity: 0;
+  animation: anim 8s ease forwards;
+  filter: hue-rotate(0);
 }
+@keyframes anim {
+    to {
+        top: -250px;
+        opacity: 1;
+        filter: hue-rotate(720deg);
+        
+    }
+  }
