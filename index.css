@@ -1,0 +1,13 @@
+body{
+    min-height: 100vh;
+    overflow: hidden;
+}
+.bubble{
+    background-color: aqua;
+    border-radius: 100px;
+    opacity: 0;
+    animation: anim 8s ease forwards;
+    filter: hue-rotate(0);
+    
+    
+}
